@@ -1,0 +1,22 @@
+{
+  "tasks": {},
+  "settings": {
+    "parallel_downloads": 3,
+    "quality": "720",
+    "paused": false,
+    "sort_order": "new_old",
+    "current_source": null,
+    "current_channel": "",
+    "dest_chat_id": 0,
+    "dest_chat_title": ""
+  },
+  "stats": {
+    "completed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "bytes_uploaded": 0,
+    "total_time": 0.0,
+    "failed_list": [],
+    "date": "2026-07-29"
+  }
+}
